@@ -28,7 +28,6 @@ export class Aplicacao {
 
   constructor(private authService: AuthService, private router: Router) {
     this.sidenavitems = this.sidenavserv.getAll();
-    // Carrega preferência do usuário
     const saved = localStorage.getItem('dark-mode');
     if (saved === 'true') {
       this.isDark.set(true);
@@ -36,7 +35,7 @@ export class Aplicacao {
       this.logo = "logo_branco.png"
     }
 
-    // Sempre salva quando muda
+    //LINK - comentarios.txt/
     effect(() => {
       localStorage.setItem('dark-mode', this.isDark().toString());
     });
@@ -60,6 +59,8 @@ export class Aplicacao {
   }
 
   logout(){
+    document.documentElement.classList.remove('dark-theme');
+    localStorage.setItem('dark-mode', 'false');
     this.authService.logout();
     this.router.navigate(['/home']);
   }
