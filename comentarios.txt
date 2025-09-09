@@ -1,0 +1,23 @@
+COPY PASTE
+// SECTION[id= / epic=]
+// NOTE[id=]
+// TODO[id=]
+// REVIEW[id=]
+// FIXME[id=]
+// !SECTION
+
+
+// SECTION[epic=src] - SRC 
+    // SECTION[id=SCSS-GLOBAL] - SCSS GLOBAL
+        // ANCHOR - Arquivo scss global do projeto - pode ser utilizado em casos de confito com o Angular Material.
+        // NOTE[id=SCSS-GLOBAL-THEME] - Configuração do html para fazer a troca de light mode para dark mode alterando apropriedade theme-type.
+        // NOTE[id=SCSS-GLOBAL-SIDENAV_NGDEEP] - (/app) Adicionado aqui para evitar ng:deep - transforma o sidenav left em flex para ajuste de gap.
+        // NOTE[id=SCSS-GLOBAL-SNACKBAR] - Design global para componentes do tipo mat-snackbar.
+    // !SECTION
+    // SECTION[id=MAIN] - MAIN
+        // ANCHOR - Até o momento main padrão angular 20, sem alterações.
+    // !SECTION
+    // SECTION[id=INDEX] - INDEX
+        // ANCHOR - Até o momento html padrão angular 20, com fonte roboto e material icons.
+    // !SECTION
+//!SECTION

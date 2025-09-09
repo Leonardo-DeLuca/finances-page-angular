@@ -1,6 +1,7 @@
+//LINK - comentarios.txt#SCSS-GLOBAL
 @use '@angular/material' as mat;
 
-// Tema claro
+//LINK - comentarios.txt#SCSS-GLOBAL-THEME
 html {
   @include mat.theme((
     color: (
@@ -19,7 +20,7 @@ html {
   ));
 }
 
-// Tema escuro
+//LINK - comentarios.txt#SCSS-GLOBAL-THEME
 html.dark-theme {
   @include mat.theme((
     color: (
@@ -45,19 +46,19 @@ body {
   color: var(--mat-sys-on-surface);
   font: var(--mat-sys-body-medium);
 
-  // Reset the user agent margin.
   margin: 0;
 }
 
 html, body { height: 100%; }
 body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
 
-//adicionado aqui para evitar ng:deep - transforma o sidenav left em flex para ajuste de gap;
+// LINK - comentarios.txt#SCSS-GLOBAL-SIDENAV_NGDEEP
 .mat-drawer-inner-container {
   display: flex;
   flex-direction: column;
 }
 
+// LINK - comentarios.txt#SCSS-GLOBAL-SNACKBAR
 :root {
   @include mat.snack-bar-overrides((
     container-color: var(--mat-sys-on-surface),
