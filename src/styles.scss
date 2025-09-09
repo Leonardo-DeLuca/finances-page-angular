@@ -1,7 +1,7 @@
-//LINK - comentarios.txt#SCSS-GLOBAL
+// ANCHOR - Arquivo scss global do projeto - pode ser utilizado em casos de confito com o Angular Material.
 @use '@angular/material' as mat;
 
-//LINK - comentarios.txt#SCSS-GLOBAL-THEME
+// LINK cmts#STYLES_SCSS-THEME
 html {
   @include mat.theme((
     color: (
@@ -20,7 +20,7 @@ html {
   ));
 }
 
-//LINK - comentarios.txt#SCSS-GLOBAL-THEME
+// LINK cmts#STYLES_SCSS-THEME
 html.dark-theme {
   @include mat.theme((
     color: (
@@ -52,13 +52,13 @@ body {
 html, body { height: 100%; }
 body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
 
-// LINK - comentarios.txt#SCSS-GLOBAL-SIDENAV_NGDEEP
+// NOTE - (/app) Adicionado aqui para evitar ng:deep - transforma o sidenav left em flex para ajuste de gap.
 .mat-drawer-inner-container {
   display: flex;
   flex-direction: column;
 }
 
-// LINK - comentarios.txt#SCSS-GLOBAL-SNACKBAR
+// NOTE - Design global para componentes do tipo mat-snackbar.
 :root {
   @include mat.snack-bar-overrides((
     container-color: var(--mat-sys-on-surface),

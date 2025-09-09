@@ -1,3 +1,4 @@
+// ANCHOR - Arquivo para gerenciamento das rotas.
 import { Routes } from '@angular/router';
 import { Home } from './components/home/home';
 import { Login } from './components/login/login';
@@ -6,7 +7,9 @@ import { Aplicacao } from './components/aplicacao/aplicacao';
 import { authGuard } from './guards/auth-guard';
 import { LoginGuard } from './guards/login-guard';
 
+// NOTE - Exporta routes para configuração do sistema de rotas. routes é do tipo Routes do Angular, é um array de objetos, 1 objeto =  1 rota.
 export const routes: Routes = [
+    // NOTE - Definição das rotas login, register, app, e geral (**).
     {path: '', component: Home},
     {path: 'login', component: Login, canActivate: [LoginGuard]},
     {path: 'register', component: Register},

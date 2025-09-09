@@ -35,7 +35,7 @@ export class Aplicacao {
       this.logo = "logo_branco.png"
     }
 
-    //LINK - comentarios.txt/
+    //LINK - cmts/
     effect(() => {
       localStorage.setItem('dark-mode', this.isDark().toString());
     });
