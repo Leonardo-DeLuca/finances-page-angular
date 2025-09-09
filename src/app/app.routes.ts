@@ -1,4 +1,4 @@
-// ANCHOR - Arquivo para gerenciamento das rotas.
+// FILE (APP.ROUTE.TS) - Arquivo para gerenciamento das rotas.
 import { Routes } from '@angular/router';
 import { Home } from './components/home/home';
 import { Login } from './components/login/login';
