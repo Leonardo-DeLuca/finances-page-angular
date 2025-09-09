@@ -52,7 +52,7 @@ body {
 html, body { height: 100%; }
 body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
 
-// NOTE - (/app) Adicionado aqui para evitar ng:deep - transforma o sidenav left em flex para ajuste de gap.
+// NOTE - Adicionado aqui para evitar ng:deep - transforma o sidenav left em flex para ajuste de gap.
 .mat-drawer-inner-container {
   display: flex;
   flex-direction: column;

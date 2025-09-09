@@ -11,9 +11,11 @@ import { LoginGuard } from './guards/login-guard';
 export const routes: Routes = [
     // NOTE - Definição das rotas login, register, app, e geral (**).
     {path: '', component: Home},
-    {path: 'login', component: Login, canActivate: [LoginGuard]},
+    // NOTE - Rota login possui um guard de ativação LoginGuard ->
+    {path: 'login', component: Login, canActivate: [LoginGuard]}, // LINK src\app\guards\login-guard.ts
     {path: 'register', component: Register},
-    {path: 'app', component: Aplicacao, canActivate: [authGuard],children: [
+    // NOTE - Rota app possui childs para alterar a vizualização do componente dentro da aplicação em si, o loadComponent faz a importação do componente ocorrer só ao acessar a rota, tornando mais leve. Possui um quard authGuad ->
+    {path: 'app', component: Aplicacao, canActivate: [authGuard],children: [ // LINK src\app\guards\auth-guard.ts
         {path: '', redirectTo: 'dashboard', pathMatch: 'full'},
         {path: 'dashboard', loadComponent: () => import('./components/aplicacao/dashboard/dashboard').then(m => m.Dashboard)},
         {path: 'invoices', loadComponent: () => import('./components/aplicacao/invoices/invoices').then(m => m.Invoices)},
