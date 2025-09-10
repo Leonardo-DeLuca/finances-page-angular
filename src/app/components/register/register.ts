@@ -4,7 +4,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from "@angular/material/card";
 import { MatInputModule } from "@angular/material/input";
 import { MatIconModule } from "@angular/material/icon";
-import { Router, RouterLink } from '@angular/router';
+import { RouterLink } from '@angular/router';
 import { confirmPasswordValidator } from '../../validators/confirm-password.validator';
 import { UsersService } from '../../services/users-service';
 import { SignUpData } from '../../interfaces/signupdata-interface';
@@ -19,7 +19,6 @@ import { MatSnackBar } from '@angular/material/snack-bar';
 export class Register {
   signUpForm: FormGroup;
   private _snackBar = inject(MatSnackBar);
-  private router = inject(Router);
   loginSucess: boolean;
 
   constructor(private fb: FormBuilder, private usersService: UsersService) {

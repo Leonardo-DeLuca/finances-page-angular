@@ -12,7 +12,8 @@ export const appConfig: ApplicationConfig = {
     provideZonelessChangeDetection(),
     // NOTE - Faz as rotas funcionarem através do app.routes, também ativa animação para a navegação entre rotas.
     provideRouter(routes, withViewTransitions()),
-    // NOTE - Permite usar injeção de HttpClient na aplicação.
+    // NOTE - Permite usar injeção de HttpClient* na aplicação.
+    //* LINK cmts#HTTPCLIENT
     provideHttpClient()
   ]
 };
