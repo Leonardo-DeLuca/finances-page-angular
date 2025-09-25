@@ -20,14 +20,13 @@ import { CommonModule } from '@angular/common';
 export class Aplicacao {
   sidenavserv: SidenavService = inject(SidenavService);
   logo: string = 'logo.webp';
-  auth = inject(AuthService);
   private router = inject(Router);
 
   sidenavitems: SidenavitemsInterface[] = [];
   
   isDark = signal(false);
 
-  constructor(private authService: AuthService) {
+  constructor(public authService: AuthService) {
     this.sidenavitems = this.sidenavserv.getAll();
     const saved = localStorage.getItem('dark-mode');
     if (saved === 'true') {

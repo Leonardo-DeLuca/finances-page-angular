@@ -22,7 +22,7 @@
                 }
             }
         </mat-list>
-        @let user = auth.user();
+        @let user = authService.user();
         <div class="user">
             <img class="user-img" src="Leonardo.webp" alt="user image">
             <span class="user-name">{{user?.firstName}} {{user?.lastName}}</span>
