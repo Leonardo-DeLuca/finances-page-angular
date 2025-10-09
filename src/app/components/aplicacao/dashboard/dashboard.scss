@@ -1,0 +1,11 @@
+.dashboard{
+    margin: 3em;
+    height: 50%;
+    display: flex;
+}
+
+.totals{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+}

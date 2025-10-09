@@ -1,0 +1,55 @@
+@use '@angular/material' as mat;
+
+.accountCard {
+  @include mat.card-overrides((outlined-container-color: var(--mat-sys-surface),
+      title-text-font: 'Roboto',
+      title-text-weight: 500,
+      title-text-size: 18px));
+
+  height: 100%;
+  width: 360px;
+}
+
+.cardHeader {
+  padding: 1.2em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mat-mdc-card-title{
+  flex: 2;
+}
+
+.add-new-acc-btn {
+  @include mat.button-overrides((outlined-label-text-size: 14px,
+      outlined-container-height: 30px,
+      outlined-horizontal-padding: 14px,
+      outlined-container-shape: 8px,
+      outlined-label-text-color: var(--mat-sys-on-surface),
+      outlined-label-text-weight: 500
+      ));
+}
+
+.more-acc-btn {
+  @include mat.button-overrides((outlined-container-height: 30px,
+      outlined-container-shape: 8px,
+      outlined-label-text-color: var(--mat-sys-on-surface)
+  ));
+  min-width: 32px;   
+  padding: 8px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.more-acc-btn mat-icon{
+  left: 7px
+}
+
+.headerDivider {
+  width: 99.5%;
+  border: solid 1px var(--mat-sys-outline-variant);
+  margin: 0em;
+}

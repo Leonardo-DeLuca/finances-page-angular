@@ -65,3 +65,7 @@ body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
     supporting-text-line-height: 2em
   ));
 }
+// Outro caso para evitar ng:deep.
+.accountCard .mat-mdc-card-header-text {
+  flex-grow: 1;
+}
